@@ -1,0 +1,3165 @@
+fileFormatVersion: 2
+guid: 49fa013a8f135c047a0c69c78575e36c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4126707781819548910
+    second: sonic_tile_3_0
+  - first:
+      213: 1530088739050254657
+    second: sonic_tile_3_1
+  - first:
+      213: 1257642295323098268
+    second: sonic_tile_3_2
+  - first:
+      213: -7657065379791573524
+    second: sonic_tile_3_3
+  - first:
+      213: 2532468559236164190
+    second: sonic_tile_3_4
+  - first:
+      213: -2390502126793722286
+    second: sonic_tile_3_5
+  - first:
+      213: -3734902850699673262
+    second: sonic_tile_3_6
+  - first:
+      213: 8408632467074095873
+    second: sonic_tile_3_7
+  - first:
+      213: -2430647744423710227
+    second: sonic_tile_3_8
+  - first:
+      213: 1359922712252769364
+    second: sonic_tile_3_9
+  - first:
+      213: 3075859846740247787
+    second: sonic_tile_3_10
+  - first:
+      213: 8133933451598185222
+    second: sonic_tile_3_11
+  - first:
+      213: -7568217835023540481
+    second: sonic_tile_3_12
+  - first:
+      213: -3188012858711235886
+    second: sonic_tile_3_13
+  - first:
+      213: -7908737059611012432
+    second: sonic_tile_3_14
+  - first:
+      213: 3299720071577227655
+    second: sonic_tile_3_15
+  - first:
+      213: -1007054234153392920
+    second: sonic_tile_3_16
+  - first:
+      213: -831118992077182204
+    second: sonic_tile_3_17
+  - first:
+      213: 4945355705975979825
+    second: sonic_tile_3_18
+  - first:
+      213: 5653922475185972673
+    second: sonic_tile_3_19
+  - first:
+      213: 7054756565592523869
+    second: sonic_tile_3_20
+  - first:
+      213: 8563785131834014305
+    second: sonic_tile_3_21
+  - first:
+      213: -345142928349340008
+    second: sonic_tile_3_22
+  - first:
+      213: -8922536818080212271
+    second: sonic_tile_3_23
+  - first:
+      213: -3223542053176398218
+    second: sonic_tile_3_24
+  - first:
+      213: -8747334356852402751
+    second: sonic_tile_3_25
+  - first:
+      213: 570147877914226113
+    second: sonic_tile_3_26
+  - first:
+      213: 3732377828163277381
+    second: sonic_tile_3_27
+  - first:
+      213: -3089664438620451581
+    second: sonic_tile_3_28
+  - first:
+      213: 4204437285943658923
+    second: sonic_tile_3_29
+  - first:
+      213: -7636548548767918332
+    second: sonic_tile_3_30
+  - first:
+      213: 1261630689293357990
+    second: sonic_tile_3_31
+  - first:
+      213: 1200507684650681523
+    second: sonic_tile_3_32
+  - first:
+      213: -929122793154945933
+    second: sonic_tile_3_33
+  - first:
+      213: -7102102611620640067
+    second: sonic_tile_3_34
+  - first:
+      213: -1610429503585879708
+    second: sonic_tile_3_35
+  - first:
+      213: -5389611614366262445
+    second: sonic_tile_3_36
+  - first:
+      213: 1191503594285720946
+    second: sonic_tile_3_37
+  - first:
+      213: 5700657176804746123
+    second: sonic_tile_3_38
+  - first:
+      213: 1560255374457480325
+    second: sonic_tile_3_39
+  - first:
+      213: -8479385801836744051
+    second: sonic_tile_3_40
+  - first:
+      213: 6251762499683344733
+    second: sonic_tile_3_41
+  - first:
+      213: 4302852077010560195
+    second: sonic_tile_3_42
+  - first:
+      213: 9027658135259908940
+    second: sonic_tile_3_43
+  - first:
+      213: -1110946530851640530
+    second: sonic_tile_3_44
+  - first:
+      213: 713627867634834055
+    second: sonic_tile_3_45
+  - first:
+      213: 6773885966801115644
+    second: sonic_tile_3_46
+  - first:
+      213: -5145905440403226613
+    second: sonic_tile_3_47
+  - first:
+      213: 8084425082591197665
+    second: sonic_tile_3_48
+  - first:
+      213: 1919284183658780743
+    second: sonic_tile_3_49
+  - first:
+      213: 4079159992447593074
+    second: sonic_tile_3_50
+  - first:
+      213: 8541275769799813395
+    second: sonic_tile_3_51
+  - first:
+      213: -6168379101813238039
+    second: sonic_tile_3_52
+  - first:
+      213: 2260173116385639693
+    second: sonic_tile_3_53
+  - first:
+      213: -8319245169189681817
+    second: sonic_tile_3_54
+  - first:
+      213: -435783491325130392
+    second: sonic_tile_3_55
+  - first:
+      213: -1283095799328690719
+    second: sonic_tile_3_56
+  - first:
+      213: 495398823141316025
+    second: sonic_tile_3_57
+  - first:
+      213: -1961564139147584569
+    second: sonic_tile_3_58
+  - first:
+      213: -5017189166008750986
+    second: sonic_tile_3_59
+  - first:
+      213: 6892297037804895943
+    second: sonic_tile_3_60
+  - first:
+      213: -8958732897480874956
+    second: sonic_tile_3_61
+  - first:
+      213: 2906293301299138390
+    second: sonic_tile_3_62
+  - first:
+      213: 4106617772858116929
+    second: sonic_tile_3_63
+  - first:
+      213: -1262856762982075929
+    second: sonic_tile_3_64
+  - first:
+      213: -6957036789578209925
+    second: sonic_tile_3_65
+  - first:
+      213: 3380437860103313828
+    second: sonic_tile_3_66
+  - first:
+      213: -1506130786101163553
+    second: sonic_tile_3_67
+  - first:
+      213: 2545869159946343515
+    second: sonic_tile_3_68
+  - first:
+      213: 3998389978880067773
+    second: sonic_tile_3_69
+  - first:
+      213: -836052561569986047
+    second: sonic_tile_3_70
+  - first:
+      213: -8562556021309865774
+    second: sonic_tile_3_71
+  - first:
+      213: -2696260941450576533
+    second: sonic_tile_3_72
+  - first:
+      213: 2171168853449060289
+    second: sonic_tile_3_73
+  - first:
+      213: 4453566004051466043
+    second: sonic_tile_3_74
+  - first:
+      213: 5842408218343354967
+    second: sonic_tile_3_75
+  - first:
+      213: 1027625811496562385
+    second: sonic_tile_3_76
+  - first:
+      213: -5662510437388155661
+    second: sonic_tile_3_77
+  - first:
+      213: -4334238180170162807
+    second: sonic_tile_3_78
+  - first:
+      213: 5876393439513083914
+    second: sonic_tile_3_79
+  - first:
+      213: 4432421874619744198
+    second: sonic_tile_3_80
+  - first:
+      213: -3521513017377303308
+    second: sonic_tile_3_81
+  - first:
+      213: -537492087024073887
+    second: sonic_tile_3_82
+  - first:
+      213: 5763106564439990709
+    second: sonic_tile_3_83
+  - first:
+      213: -3243342077622901549
+    second: sonic_tile_3_84
+  - first:
+      213: 3840519692643136505
+    second: sonic_tile_3_85
+  - first:
+      213: -738047159519226715
+    second: sonic_tile_3_86
+  - first:
+      213: -1883148233974954409
+    second: sonic_tile_3_87
+  - first:
+      213: -8378414613281658833
+    second: sonic_tile_3_88
+  - first:
+      213: 7008279186284941379
+    second: sonic_tile_3_89
+  - first:
+      213: -4467343648699464496
+    second: sonic_tile_3_90
+  - first:
+      213: -219773244403574998
+    second: sonic_tile_3_91
+  - first:
+      213: 1675318060502845090
+    second: sonic_tile_3_92
+  - first:
+      213: -383765732531353229
+    second: sonic_tile_3_93
+  - first:
+      213: 7333363797852906342
+    second: sonic_tile_3_94
+  - first:
+      213: 3876432593178975946
+    second: sonic_tile_3_95
+  - first:
+      213: 5627373795533592646
+    second: sonic_tile_3_96
+  - first:
+      213: 4533793261887789349
+    second: sonic_tile_3_97
+  - first:
+      213: -8414114948244714735
+    second: sonic_tile_3_98
+  - first:
+      213: -6377294277353892465
+    second: sonic_tile_3_99
+  - first:
+      213: 7662841939027409010
+    second: sonic_tile_3_100
+  - first:
+      213: 3662806818312497434
+    second: sonic_tile_3_101
+  - first:
+      213: 2446369348212729129
+    second: sonic_tile_3_102
+  - first:
+      213: 144703405370310745
+    second: sonic_tile_3_103
+  - first:
+      213: -7295098369074642001
+    second: sonic_tile_3_104
+  - first:
+      213: 1070353019920683102
+    second: sonic_tile_3_105
+  - first:
+      213: 2077681258734067009
+    second: sonic_tile_3_106
+  - first:
+      213: -8267661508614594868
+    second: sonic_tile_3_107
+  - first:
+      213: 7028484190321889980
+    second: sonic_tile_3_108
+  - first:
+      213: 1622326491823604481
+    second: sonic_tile_3_109
+  - first:
+      213: 2715277768622879287
+    second: sonic_tile_3_110
+  - first:
+      213: 1229232198303348758
+    second: sonic_tile_3_111
+  - first:
+      213: -412930664609384646
+    second: sonic_tile_3_112
+  - first:
+      213: 763429785774178707
+    second: sonic_tile_3_113
+  - first:
+      213: -1863681495560363257
+    second: sonic_tile_3_114
+  - first:
+      213: 8256435607867363092
+    second: sonic_tile_3_115
+  - first:
+      213: 7351427730291957100
+    second: sonic_tile_3_116
+  - first:
+      213: 9167148983241411733
+    second: sonic_tile_3_117
+  - first:
+      213: -7968605138243274675
+    second: sonic_tile_3_118
+  - first:
+      213: -6452854777650651735
+    second: sonic_tile_3_119
+  - first:
+      213: 7836844582878304079
+    second: sonic_tile_3_120
+  - first:
+      213: 2987819177946139265
+    second: sonic_tile_3_121
+  - first:
+      213: -1740491029758756294
+    second: sonic_tile_3_122
+  - first:
+      213: 6834690591302347955
+    second: sonic_tile_3_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sonic_tile_3_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 579
+        width: 122
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b3eccf22dfab6c0800000000000000
+      internalID: -4126707781819548910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_1
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 579
+        width: 114
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1417ae5f997fb3510800000000000000
+      internalID: 1530088739050254657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_2
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 576
+        width: 122
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c7d3b110b047110800000000000000
+      internalID: 1257642295323098268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 546
+        width: 122
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cede49f1b93acb590800000000000000
+      internalID: -7657065379791573524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 546
+        width: 122
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5aed1eacb2252320800000000000000
+      internalID: 2532468559236164190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_5
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 543
+        width: 122
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256f4a92bfa33ded0800000000000000
+      internalID: -2390502126793722286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_6
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 530
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251c37945a5fa2cc0800000000000000
+      internalID: -3734902850699673262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_7
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 530
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b94ce8da671b470800000000000000
+      internalID: 8408632467074095873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_8
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 530
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1358b21ca944ed0800000000000000
+      internalID: -2430647744423710227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_9
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 530
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454efc9608a6fd210800000000000000
+      internalID: 1359922712252769364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_10
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 530
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be407d7eb36afaa20800000000000000
+      internalID: 3075859846740247787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_11
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 530
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6034d29f06981e070800000000000000
+      internalID: 8133933451598185222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_12
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 530
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe55a82af948f690800000000000000
+      internalID: -7568217835023540481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 530
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2a3212237e1c3d0800000000000000
+      internalID: -3188012858711235886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_14
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 530
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b21bebeb858e3290800000000000000
+      internalID: -7908737059611012432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_15
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 530
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78156942ce5facd20800000000000000
+      internalID: 3299720071577227655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_16
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 528
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4ebb772893602f0800000000000000
+      internalID: -1007054234153392920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_17
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 530
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ba82f1ea54774f0800000000000000
+      internalID: -831118992077182204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_18
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 530
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f36ae10de61a440800000000000000
+      internalID: 4945355705975979825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_19
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 530
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5ae011984c67e40800000000000000
+      internalID: 5653922475185972673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_20
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 530
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d544ffcf7b787e160800000000000000
+      internalID: 7054756565592523869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_21
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 530
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16afcbb543da8d670800000000000000
+      internalID: 8563785131834014305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_22
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 528
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89edff6d55ec53bf0800000000000000
+      internalID: -345142928349340008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_23
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 530
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da1cfe9908cc2480800000000000000
+      internalID: -8922536818080212271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_24
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 530
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e23e9e49da343d0800000000000000
+      internalID: -3223542053176398218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_25
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 530
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c51e307fb93b9680800000000000000
+      internalID: -8747334356852402751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_26
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 530
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd2584697299e700800000000000000
+      internalID: 570147877914226113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_27
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 513
+        width: 122
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54257371cd11cc330800000000000000
+      internalID: 3732377828163277381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_28
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 519
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d0fd4109e4f15d0800000000000000
+      internalID: -3089664438620451581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_29
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 519
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9441d7f69295a30800000000000000
+      internalID: 4204437285943658923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_30
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407d9a81e87850690800000000000000
+      internalID: -7636548548767918332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_31
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 519
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3df017d66328110800000000000000
+      internalID: 1261630689293357990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_32
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b40bbde06f09a010800000000000000
+      internalID: 1200507684650681523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_33
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 519
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cd7490eb71b13f0800000000000000
+      internalID: -929122793154945933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_34
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 517
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba4af3ad43407d90800000000000000
+      internalID: -7102102611620640067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_35
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46974fe16ea96a9e0800000000000000
+      internalID: -1610429503585879708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_36
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b1168cac04435b0800000000000000
+      internalID: -5389611614366262445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_37
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 519
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2756006c432198010800000000000000
+      internalID: 1191503594285720946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_38
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b836ab9bf7dcc1f40800000000000000
+      internalID: 5700657176804746123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_39
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 519
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584ae691ff327a510800000000000000
+      internalID: 1560255374457480325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_40
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 519
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82b708f98b235a80800000000000000
+      internalID: -8479385801836744051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_41
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51ebb5ced8b2c650800000000000000
+      internalID: 6251762499683344733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_42
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 519
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c42443aa2dc6bb30800000000000000
+      internalID: 4302852077010560195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_43
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 519
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b05d15e3fa84d70800000000000000
+      internalID: 9027658135259908940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_44
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 519
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ba22824002590f0800000000000000
+      internalID: -1110946530851640530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_45
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 517
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a9130c3c057e900800000000000000
+      internalID: 713627867634834055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_46
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 519
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf91f20b56da10e50800000000000000
+      internalID: 6773885966801115644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_47
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 519
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00040124421698b0800000000000000
+      internalID: -5145905440403226613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_48
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 448
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e93b1d87c5a13070800000000000000
+      internalID: 8084425082591197665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_50
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 441
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ae2db96661c9830800000000000000
+      internalID: 4079159992447593074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_52
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 446
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e69a7c63e3856aa0800000000000000
+      internalID: -6168379101813238039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_54
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 441
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765801b889a1c8c80800000000000000
+      internalID: -8319245169189681817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_56
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 444
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eda73c2b27813ee0800000000000000
+      internalID: -1283095799328690719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_57
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 444
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b51c7bda9200e600800000000000000
+      internalID: 495398823141316025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_58
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 444
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb96f9eecf17c4e0800000000000000
+      internalID: -1961564139147584569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_59
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 444
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c2c15290d5f5ab0800000000000000
+      internalID: -5017189166008750986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_60
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 444
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce76d093ab56af50800000000000000
+      internalID: 6892297037804895943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_62
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 444
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f480dfb5a355820800000000000000
+      internalID: 2906293301299138390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_64
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 444
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1f048077e697ee0800000000000000
+      internalID: -1262856762982075929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_66
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 444
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a95dbcc25ab9ee20800000000000000
+      internalID: 3380437860103313828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_67
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 408
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd90925a706291be0800000000000000
+      internalID: -1506130786101163553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_68
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 408
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54593b238eb45320800000000000000
+      internalID: 2545869159946343515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_69
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 408
+        width: 49
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8c0ac50822d7730800000000000000
+      internalID: 3998389978880067773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_70
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 408
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ac016ff9eb564f0800000000000000
+      internalID: -836052561569986047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_71
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 432
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0817c3aa0bb2980800000000000000
+      internalID: -8562556021309865774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_72
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 424
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6df31b85f4f49ad0800000000000000
+      internalID: -2696260941450576533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_73
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 424
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf2931a19a812e10800000000000000
+      internalID: 2171168853449060289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_74
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 432
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b375e374fae3ecd30800000000000000
+      internalID: 4453566004051466043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_75
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 432
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752bd27f157641150800000000000000
+      internalID: 5842408218343354967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_76
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 421
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de66402b3cd24e00800000000000000
+      internalID: 1027625811496562385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_77
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 421
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4898a22c8ba61b0800000000000000
+      internalID: -5662510437388155661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_78
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 415
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d9503c651b9d3c0800000000000000
+      internalID: -4334238180170162807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_79
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 421
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a000d92e2b42d8150800000000000000
+      internalID: 5876393439513083914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_81
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 363
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4df478192112fc0800000000000000
+      internalID: -3521513017377303308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_82
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 354
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163c85b6bc17a88f0800000000000000
+      internalID: -537492087024073887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_83
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 362
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1ea28d2eaaaff40800000000000000
+      internalID: 5763106564439990709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_84
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 368
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4a53a70955df2d0800000000000000
+      internalID: -3243342077622901549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_85
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 336
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3f2e000544c4530800000000000000
+      internalID: 3840519692643136505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_86
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 350
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4de5dc40ee1c5f0800000000000000
+      internalID: -738047159519226715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_87
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 350
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756c48698a6bdd5e0800000000000000
+      internalID: -1883148233974954409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_88
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 350
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28a76acc44e9bb80800000000000000
+      internalID: -8378414613281658833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_89
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 350
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3401749d9c8624160800000000000000
+      internalID: 7008279186284941379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_90
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 350
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4cba9de9ec002c0800000000000000
+      internalID: -4467343648699464496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_91
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 350
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27903c066533fcf0800000000000000
+      internalID: -219773244403574998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_92
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 350
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6811a56ecef3710800000000000000
+      internalID: 1675318060502845090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_93
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 350
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379408b79179caaf0800000000000000
+      internalID: -383765732531353229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_94
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 350
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6636bb3358755c560800000000000000
+      internalID: 7333363797852906342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_95
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 350
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acedd20c7eadbc530800000000000000
+      internalID: 3876432593178975946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_96
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 328
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6481f15e6a2781e40800000000000000
+      internalID: 5627373795533592646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_97
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52991eb53f44bee30800000000000000
+      internalID: 4533793261887789349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_98
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 336
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bc192d80f0b3b80800000000000000
+      internalID: -8414114948244714735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_99
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 334
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f859032a4ac4f77a0800000000000000
+      internalID: -6377294277353892465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_100
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 334
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278b1b1e422e75a60800000000000000
+      internalID: 7662841939027409010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_101
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 308
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1925661567e4d230800000000000000
+      internalID: 3662806818312497434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_102
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 318
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925af95f5ff33f120800000000000000
+      internalID: 2446369348212729129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_103
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 318
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95003e20bf6120200800000000000000
+      internalID: 144703405370310745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_104
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 284
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa346c53faa92ca90800000000000000
+      internalID: -7295098369074642001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_105
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 282
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5093a09668aade00800000000000000
+      internalID: 1070353019920683102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_106
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 300
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d9457c81865dc10800000000000000
+      internalID: 2077681258734067009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_107
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 282
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce5bdf69ad534d80800000000000000
+      internalID: -8267661508614594868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_108
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 303
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2d591f1213a8160800000000000000
+      internalID: 7028484190321889980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_109
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 280
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1030ade4959a38610800000000000000
+      internalID: 1622326491823604481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_110
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 288
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73238419eba9ea520800000000000000
+      internalID: 2715277768622879287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_111
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 272
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618f75eeb2c1f0110800000000000000
+      internalID: 1229232198303348758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_112
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 271
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3777139fb9f44af0800000000000000
+      internalID: -412930664609384646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_113
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 252
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391c508685f389a00800000000000000
+      internalID: 763429785774178707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_114
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 252
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703e7a2dd8fd226e0800000000000000
+      internalID: -1863681495560363257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_115
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 226
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f02ddd070c49270800000000000000
+      internalID: 8256435607867363092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_116
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 173
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d12083294850660800000000000000
+      internalID: 7351427730291957100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_117
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 117
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c003d3e61483f70800000000000000
+      internalID: 9167148983241411733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_118
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 117
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4838a3a8d3d96190800000000000000
+      internalID: -7968605138243274675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_119
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 117
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad53f6b4cad276a0800000000000000
+      internalID: -6452854777650651735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_120
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 117
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47d76270a012cc60800000000000000
+      internalID: 7836844582878304079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_121
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 117
+        width: 40
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a449256bdd67920800000000000000
+      internalID: 2987819177946139265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_122
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 117
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ab97441a888d7e0800000000000000
+      internalID: -1740491029758756294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_tile_3_123
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 117
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bce74c81e2b9de50800000000000000
+      internalID: 6834690591302347955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a2dfe0c16488a7f4db39859ef66c86be
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sonic_tile_3_0: -4126707781819548910
+      sonic_tile_3_1: 1530088739050254657
+      sonic_tile_3_10: 3075859846740247787
+      sonic_tile_3_100: 7662841939027409010
+      sonic_tile_3_101: 3662806818312497434
+      sonic_tile_3_102: 2446369348212729129
+      sonic_tile_3_103: 144703405370310745
+      sonic_tile_3_104: -7295098369074642001
+      sonic_tile_3_105: 1070353019920683102
+      sonic_tile_3_106: 2077681258734067009
+      sonic_tile_3_107: -8267661508614594868
+      sonic_tile_3_108: 7028484190321889980
+      sonic_tile_3_109: 1622326491823604481
+      sonic_tile_3_11: 8133933451598185222
+      sonic_tile_3_110: 2715277768622879287
+      sonic_tile_3_111: 1229232198303348758
+      sonic_tile_3_112: -412930664609384646
+      sonic_tile_3_113: 763429785774178707
+      sonic_tile_3_114: -1863681495560363257
+      sonic_tile_3_115: 8256435607867363092
+      sonic_tile_3_116: 7351427730291957100
+      sonic_tile_3_117: 9167148983241411733
+      sonic_tile_3_118: -7968605138243274675
+      sonic_tile_3_119: -6452854777650651735
+      sonic_tile_3_12: -7568217835023540481
+      sonic_tile_3_120: 7836844582878304079
+      sonic_tile_3_121: 2987819177946139265
+      sonic_tile_3_122: -1740491029758756294
+      sonic_tile_3_123: 6834690591302347955
+      sonic_tile_3_13: -3188012858711235886
+      sonic_tile_3_14: -7908737059611012432
+      sonic_tile_3_15: 3299720071577227655
+      sonic_tile_3_16: -1007054234153392920
+      sonic_tile_3_17: -831118992077182204
+      sonic_tile_3_18: 4945355705975979825
+      sonic_tile_3_19: 5653922475185972673
+      sonic_tile_3_2: 1257642295323098268
+      sonic_tile_3_20: 7054756565592523869
+      sonic_tile_3_21: 8563785131834014305
+      sonic_tile_3_22: -345142928349340008
+      sonic_tile_3_23: -8922536818080212271
+      sonic_tile_3_24: -3223542053176398218
+      sonic_tile_3_25: -8747334356852402751
+      sonic_tile_3_26: 570147877914226113
+      sonic_tile_3_27: 3732377828163277381
+      sonic_tile_3_28: -3089664438620451581
+      sonic_tile_3_29: 4204437285943658923
+      sonic_tile_3_3: -7657065379791573524
+      sonic_tile_3_30: -7636548548767918332
+      sonic_tile_3_31: 1261630689293357990
+      sonic_tile_3_32: 1200507684650681523
+      sonic_tile_3_33: -929122793154945933
+      sonic_tile_3_34: -7102102611620640067
+      sonic_tile_3_35: -1610429503585879708
+      sonic_tile_3_36: -5389611614366262445
+      sonic_tile_3_37: 1191503594285720946
+      sonic_tile_3_38: 5700657176804746123
+      sonic_tile_3_39: 1560255374457480325
+      sonic_tile_3_4: 2532468559236164190
+      sonic_tile_3_40: -8479385801836744051
+      sonic_tile_3_41: 6251762499683344733
+      sonic_tile_3_42: 4302852077010560195
+      sonic_tile_3_43: 9027658135259908940
+      sonic_tile_3_44: -1110946530851640530
+      sonic_tile_3_45: 713627867634834055
+      sonic_tile_3_46: 6773885966801115644
+      sonic_tile_3_47: -5145905440403226613
+      sonic_tile_3_48: 8084425082591197665
+      sonic_tile_3_49: 1919284183658780743
+      sonic_tile_3_5: -2390502126793722286
+      sonic_tile_3_50: 4079159992447593074
+      sonic_tile_3_51: 8541275769799813395
+      sonic_tile_3_52: -6168379101813238039
+      sonic_tile_3_53: 2260173116385639693
+      sonic_tile_3_54: -8319245169189681817
+      sonic_tile_3_55: -435783491325130392
+      sonic_tile_3_56: -1283095799328690719
+      sonic_tile_3_57: 495398823141316025
+      sonic_tile_3_58: -1961564139147584569
+      sonic_tile_3_59: -5017189166008750986
+      sonic_tile_3_6: -3734902850699673262
+      sonic_tile_3_60: 6892297037804895943
+      sonic_tile_3_61: -8958732897480874956
+      sonic_tile_3_62: 2906293301299138390
+      sonic_tile_3_63: 4106617772858116929
+      sonic_tile_3_64: -1262856762982075929
+      sonic_tile_3_65: -6957036789578209925
+      sonic_tile_3_66: 3380437860103313828
+      sonic_tile_3_67: -1506130786101163553
+      sonic_tile_3_68: 2545869159946343515
+      sonic_tile_3_69: 3998389978880067773
+      sonic_tile_3_7: 8408632467074095873
+      sonic_tile_3_70: -836052561569986047
+      sonic_tile_3_71: -8562556021309865774
+      sonic_tile_3_72: -2696260941450576533
+      sonic_tile_3_73: 2171168853449060289
+      sonic_tile_3_74: 4453566004051466043
+      sonic_tile_3_75: 5842408218343354967
+      sonic_tile_3_76: 1027625811496562385
+      sonic_tile_3_77: -5662510437388155661
+      sonic_tile_3_78: -4334238180170162807
+      sonic_tile_3_79: 5876393439513083914
+      sonic_tile_3_8: -2430647744423710227
+      sonic_tile_3_80: 4432421874619744198
+      sonic_tile_3_81: -3521513017377303308
+      sonic_tile_3_82: -537492087024073887
+      sonic_tile_3_83: 5763106564439990709
+      sonic_tile_3_84: -3243342077622901549
+      sonic_tile_3_85: 3840519692643136505
+      sonic_tile_3_86: -738047159519226715
+      sonic_tile_3_87: -1883148233974954409
+      sonic_tile_3_88: -8378414613281658833
+      sonic_tile_3_89: 7008279186284941379
+      sonic_tile_3_9: 1359922712252769364
+      sonic_tile_3_90: -4467343648699464496
+      sonic_tile_3_91: -219773244403574998
+      sonic_tile_3_92: 1675318060502845090
+      sonic_tile_3_93: -383765732531353229
+      sonic_tile_3_94: 7333363797852906342
+      sonic_tile_3_95: 3876432593178975946
+      sonic_tile_3_96: 5627373795533592646
+      sonic_tile_3_97: 4533793261887789349
+      sonic_tile_3_98: -8414114948244714735
+      sonic_tile_3_99: -6377294277353892465
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
